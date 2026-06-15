@@ -1,0 +1,14 @@
+{
+  "executions": [
+    {
+      "scenario_name": "unknown",
+      "total_candidates": 4,
+      "passed": 0,
+      "failed": 4,
+      "pass_rate": 0.0,
+      "avg_similarity_score": 0.808323528115253,
+      "avg_factual_accuracy": 0.0,
+      "timestamp": "2026-06-15T11:19:35.323770"
+    }
+  ]
+}
