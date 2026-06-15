@@ -6,7 +6,7 @@ from true_lies import (
 
 facts = {
     "capital_australia": {
-        "expected": "The capital of Australia is Canberra."
+        "expected": "The capital of Australia is Canberra." #Examples of true statements 
     },
     "python_creation": {
         "expected": "Python was created by Guido van Rossum in 1991."
