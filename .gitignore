@@ -3,6 +3,8 @@ venv/
 .venv/
 env/
 ENV/
+true_lies_reporting/
+reports/
 
 # Caché de Python
 **/__pycache__/
